@@ -1,198 +1,226 @@
-# Sigeas-Projeto
-# 📚 Sistema Escolar  
+# SIGEAS — School Management System
 
-## Funcionalidades  
+### Connecting education and technology.
 
-### 🔐 Login e autenticação (Admin, Professor, Aluno)  
+An academic full-stack project designed to simplify school management and improve the interaction between administrators, teachers and students.
 
-#### 👤 Admin  
-- Gerenciar turmas.  
-- Gerenciar professores.  
-- Gerenciar alunos.  
-
-#### 👩‍🏫 Professor  
-- Visualizar suas turmas.  
-- Lançar chamadas e notas.  
-
-#### 👨‍🎓 Aluno  
-- Consultar suas notas.  
-- Acompanhar sua frequência.  
+The project combines software development, database management, user experience research and interface design.
 
 ---
 
-## 👥 Usuários de Exemplo  
+## Features
 
-*Administrador:*  
-- Usuário: admin  
-- Senha: admin123  
+### Administrator
 
-*Professor:*  
-- Usuário: prof.ana  
-- Senha: ana123  
+- Manage classes.
+- Manage teacher records.
+- Manage student records.
 
-*Aluno:*  
-- Usuário: aluno.joao  
-- Senha: joao123  
+### Teacher
+
+- Access assigned classes.
+- Register student attendance.
+- Record student grades.
+
+### Student
+
+- View academic grades.
+- Monitor attendance.
+
+### Authentication
+
+- Login system.
+- Three distinct user roles.
+- Role-based access to system features.
+
+## Demo Accounts
+
+The following accounts are available for testing and demonstration purposes.
+
+| Role | Username | Password |
+|:---|:---|:---|
+| Administrator | `admin` | `admin123` |
+| Teacher | `prof.ana` | `ana123` |
+| Student | `aluno.joao` | `joao123` |
+
+These credentials are intended exclusively for local development and demonstration environments. They should not be used in production.
 
 ---
 
-## 🚀 Como Executar o Projeto  
+## Technologies
 
-1. Baixe ou clone este repositório:  
-bash
-git clone (nesse repositorio)
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-222222?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-222222?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=white)
 
-2. Instale as dependências na pasta do backend:
-bash
-npm i
+---
 
+## Project Structure
 
+    sigeas-projeto/
+    ├── backend/
+    ├── frontend/
+    ├── mysql.sql
+    └── README.md
 
-## 🔎 Análise de Concorrentes
+The project separates frontend and backend components and includes a MySQL database configuration file.
 
-| Plataforma   | Visão Geral                                                                 | Pontos Fortes                                                                                          | Pontos Fracos                                                                                   | Funcionalidades Interessantes                                                |
-|--------------|-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
-| *Canvas LMS (Instructure)* | Amplamente adotado em educação básica e superior, com interface intuitiva, ecossistema de integrações e apps móveis. | - Grande comunidade e documentação.<br> - Usabilidade simples, app estável.<br> - Open-source, APIs e LTI. | - Configuração institucional exige equipe técnica.<br> - Analytics avançado depende de add-ons. | Assignments, Quizzes, Discussions, Mastery Paths. |
-| *Docebo*   | Plataforma AI-first, voltada para educação corporativa, com automação e analytics robustos. | - Automação, certificações, gamificação.<br> - Advanced Analytics com previsões.<br> - Segurança corporativa (SSO, criptografia). | - Foco corporativo, menos adaptado a K-12.<br> - Custo mais alto que soluções open-source. | Jornadas automatizadas, marketplace de extensões, forecasting em analytics. |
-| *Schoology* | LMS K-12 integrado ao PowerSchool, forte em comunicação entre escola e famílias. | - Integração com fluxos escolares e comunicação com pais.<br> - Repositório de recursos e currículo.<br> - Documentação consistente. | - Melhor experiência quando usado com PowerSchool.<br> - Performance limitada em cursos muito grandes. | Conexão com pais, colaboração docente, visão do progresso do aluno. |
+---
 
-### 📊 Comparação rápida com Google Classroom
-- *Canvas*: mais completo e extensível, com trilhas de aprendizagem.  
-- *Docebo*: analytics e automação além do modelo “sala de aula”.  
-- *Schoology*: foco no dia a dia escolar com participação dos pais.
+## Getting Started
 
-## 🎭 Criação de Personas
+Clone the repository:
 
-### 👩‍💼 Administrador — Usuário: admin | Senha: admin123
+    git clone https://github.com/ClaraMirandaVie/sigeas-projeto.git
 
-*Objetivos:*
+Navigate to the backend directory:
 
-- Padronizar currículos e trilhas; acompanhar métricas de engajamento e notas.
+    cd sigeas-projeto/backend
 
-- Garantir acessibilidade e comunicação com famílias.
+Install the dependencies:
 
-*Frustrações:*
+    npm install
 
-- Relatórios fragmentados; difícil comparar turmas e professores.
+The repository includes a MySQL script for database configuration.
 
-- Integrações demoradas (chamada, notas, frequência).
+Additional environment configuration may be required before running the application.
 
-*Necessidades no app:*
+---
 
-- ✅ Perfis e permissões.
+## Product Research
 
-- ✅ Gerenciar turmas.
+The project included research into existing educational platforms to identify relevant features, usability patterns and opportunities for improvement.
 
+| Platform | Research Focus |
+|:---|:---|
+| Canvas LMS | Learning management and integrations |
+| Docebo | Automation and learning analytics |
+| Schoology | School and family communication |
+| Google Classroom | Simplicity and classroom organization |
 
+This research contributed to the definition of the proposed system features and user experience.
 
-### 👨‍🏫 Professor — Usuário: prof.ana | Senha: ana123
+---
 
-*Objetivos:*
+## User Personas
 
-- Publicar aulas, listas e quizzes rapidamente; acompanhar domínio por habilidade.
+### Administrator
 
-- Dar feedback ágil e reutilizar conteúdos entre turmas.
+**Goals**
 
-*Frustrações:*
+- Organize academic information.
+- Monitor student performance.
+- Improve institutional communication.
 
-- Subir provas e criar rubricas consome tempo.
+**Pain Points**
 
-- Dificuldade de ver quem está com dificuldades em tempo real.
+- Fragmented academic reports.
+- Complex management processes.
+- Difficulty comparing academic data.
 
-*Necessidades no app:*
+**System Needs**
 
-- ✅ Registrar chamada.
+- User profiles and permissions.
+- Class management.
 
-- ✅ Acompanhar alunos (notas/chamadas).
+### Teacher
 
+**Goals**
 
+- Organize academic activities.
+- Monitor student progress.
+- Provide timely feedback.
 
-### 👩‍🎓 Aluno — Usuário: aluno.joao | Senha: joao123
+**Pain Points**
 
-*Objetivos:*
+- Time-consuming administrative tasks.
+- Difficulty monitoring student performance.
 
-- Organizar estudos, acompanhar prazos, revisar conteúdos e simular provas.
+**System Needs**
 
-Frustrações:
+- Attendance registration.
+- Grade and student management.
 
-- Perde prazos quando as notificações são confusas.
+### Student
 
-- Aulas gravadas espalhadas.
+**Goals**
 
-Necessidades no app:
+- Organize academic activities.
+- Monitor academic performance.
+- Track attendance.
 
-- ✅ Consultar notas.
+**Pain Points**
 
-- ✅ Acompanhar frequência.
+- Fragmented academic information.
+- Difficulty tracking deadlines and progress.
 
-## 🎨 Identidade Visual (Proposta)
-## 🎨 Paleta (HEX)
+**System Needs**
 
-### Primárias
+- Access to grades.
+- Attendance monitoring.
 
-- Baby Blue: #EAFBFF (ações principais, barras, links)
+---
 
-- Ivory: #FCF8F6 (backgrounds de seções, hover leve)
+## Visual Identity
 
-### Secundárias
+The proposed visual identity prioritizes clarity, accessibility and a comfortable educational experience.
 
-- Teal Green: #00BBD1 (destaques acadêmicos, badges)
+### Color Palette
 
-- Coral: #FFA0A3 (atalhos/indicadores informativos)
+| Color | HEX | Application |
+|:---|:---|:---|
+| Baby Blue | #EAFBFF | Primary actions |
+| Ivory | #FCF8F6 | Backgrounds |
+| Teal Green | #00BBD1 | Academic highlights |
+| Coral | #FFA0A3 | Informational elements |
+| Dark Blue | #050A30 | Headings |
+| Midnight | #003D7A | Secondary text |
+| Pewter | #96A1A8 | Cards and surfaces |
+| White | #FFFFFF | Neutral backgrounds |
 
-### Neutros
+### Feedback Colors
 
-- Dark Blue: #050A30 (títulos)
+| State | HEX |
+|:---|:---|
+| Success | #B4F8C8 |
+| Warning | #FEDE00 |
+| Error | #FF424E |
+| Information | #FFA0A3 |
 
-- Midnight: #003D7A (texto secundário)
+### Typography
 
-- Pewter: #96A1A8 (cards, superfícies)
+- Inter — interface and body text.
+- Source Sans 3 — optional headings.
+- Poppins — alternative display typography.
 
-- Branco: #FFFFFF
+### Design Principles
 
-### Feedback/Estado
+- Visual consistency.
+- Clear information hierarchy.
+- Readability.
+- Accessible interface design.
+- User-centered navigation.
 
-- Sucesso: #B4F8C8
+---
 
-- Alerta: #FEDE00
+## Learning Objectives
 
-- Erro: #FF424E
+This academic project provided practical experience in:
 
-- Info: #FFA0A3
+- Full-stack software development.
+- Frontend and backend architecture.
+- Relational databases and SQL.
+- Authentication and user roles.
+- Requirements analysis.
+- Competitor research.
+- User persona development.
+- UI/UX design.
+- Visual identity development.
 
-### ✍️ Tipografia
+---
 
-- Interface/Texto corrido: Inter (sans-serif, alta legibilidade)
+## Academic Context
 
-- Destaques/Headers opcionais: Source Sans 3 ou Poppins (boa hierarquia e peso variável)
+Developed as part of the Technical Diploma in Web Systems Development at SENAC.
 
-## 💡 Justificativa de Design
-
-*Por que essa paleta?*
-- As cores escolhidas passam uma sensação de calma e confiança, que é superimportante em qualquer ambiente de estudo.
-
-- O azul bebê #EAFBFF dá ideia de leveza e organização.
-
-- O ivory #FCF8F6 deixa o fundo mais suave, sem cansar os olhos.
-
-- O teal green #00BBD1 destaca conquistas e coisas importantes.
-
-- O coral #FFA0A3 chama atenção de forma amigável, ideal para avisos rápidos.
-
-- As cores neutras equilibram tudo e deixam o conteúdo em primeiro plano.
-
-- As cores de feedback ajudam a entender rapidamente o que está acontecendo.
-
-### Por que essas fontes?
-A Inter foi escolhida porque é fácil de ler na tela, mesmo em listas pequenas.
-Para títulos, o uso de Source Sans 3 ou Poppins traz modernidade sem perder clareza.
-
-## 🎯 Relação com os objetivos pedagógicos
-
-- O design foi pensado para ser bonito, mas principalmente funcional.
-
-- As cores e fontes mantêm a atenção no conteúdo.
-
-- O contraste entre tons claros e escuros facilita a leitura em celulares ou projetores.
-
-- O ambiente digital se torna mais leve, organizado e fácil de navegar.
